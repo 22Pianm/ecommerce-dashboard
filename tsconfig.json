@@ -1,0 +1,19 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/ecommerce-dashboard"
+    },
+    {
+      "path": "./shared/ui"
+    },
+    {
+      "path": "./shared/data-access"
+    },
+    {
+      "path": "./react-dashboard"
+    }
+  ]
+}
